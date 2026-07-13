@@ -1046,24 +1046,46 @@ textarea.form-input {
         padding: 5rem 0;
     }
     
+    .container {
+        padding: 0 1.5rem;
+    }
+    
+    .header-container {
+        padding: 1rem 1.5rem;
+    }
+    
+    .header.scrolled .header-container {
+        padding: 0.75rem 1.5rem;
+    }
+    
     .mobile-toggle {
         display: block;
     }
     
     .nav-menu {
         position: fixed;
-        top: 4.8rem;
+        top: 72px;
         left: -100%;
         width: 100%;
-        height: calc(100vh - 4.8rem);
-        background-color: var(--primary);
+        height: calc(100vh - 72px);
+        background: rgba(10, 46, 28, 0.98);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
         flex-direction: column;
         align-items: center;
-        padding-top: 3rem;
-        gap: 2.5rem;
+        justify-content: flex-start;
+        padding: 3rem 1.5rem;
+        gap: 2rem;
         transition: var(--transition);
         z-index: 999;
         box-shadow: var(--shadow-lg);
+        overflow-y: auto;
+    }
+    
+    .header.scrolled .nav-menu {
+        top: 64px;
+        height: calc(100vh - 64px);
     }
     
     .nav-menu.mobile-active {
@@ -1072,7 +1094,7 @@ textarea.form-input {
     
     .nav-link {
         color: white;
-        font-size: 1.25rem;
+        font-size: 1.2rem;
     }
     
     .header.scrolled .nav-link {
@@ -1082,7 +1104,7 @@ textarea.form-input {
     .hero {
         text-align: center;
         min-height: auto;
-        padding: 8rem 0 6rem 0;
+        padding: 8rem 0 5rem 0;
     }
     
     .hero-content {
@@ -1093,6 +1115,22 @@ textarea.form-input {
         justify-content: center;
         flex-direction: column;
         gap: 1rem;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    
+    .hero-btns .btn {
+        width: 100%;
+    }
+    
+    .wave-divider svg {
+        height: 40px;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
     }
     
     .form-grid {
@@ -1121,23 +1159,56 @@ textarea.form-input {
     }
     
     .container {
-        padding: 0 1.25rem;
+        padding: 0 1rem;
+    }
+    
+    .logo-gardener {
+        font-size: 1.3rem;
+    }
+    
+    .logo-top {
+        font-size: 0.8rem;
+    }
+    
+    .logo-icon {
+        font-size: 1.4rem;
     }
     
     .stats-grid {
         grid-template-columns: 1fr;
-        gap: 2.5rem;
+        gap: 2rem;
     }
     
     .service-pills, .size-selector {
         grid-template-columns: repeat(2, 1fr);
+        gap: 0.5rem;
     }
     
     .frequency-select {
         flex-direction: column;
+        gap: 0.5rem;
     }
     
     .quote-calculator-card, .contact-form-container, .contact-info-card, .quote-output-card {
-        padding: 1.75rem;
+        padding: 1.75rem 1.25rem;
     }
 }
+
+@media (max-width: 360px) {
+    h1, .hero h1 {
+        font-size: 1.95rem;
+    }
+    
+    .logo-gardener {
+        font-size: 1.15rem;
+    }
+    
+    .service-pills, .size-selector {
+        grid-template-columns: 1fr;
+    }
+    
+    .quote-calculator-card, .contact-form-container, .contact-info-card, .quote-output-card {
+        padding: 1.25rem 0.85rem;
+    }
+}
+
