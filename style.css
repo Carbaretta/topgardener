@@ -227,8 +227,9 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 0.95rem;
     font-style: italic;
     font-weight: 300;
-    color: var(--neutral-muted);
+    color: rgba(255, 255, 255, 0.8);
     letter-spacing: 0.05em;
+    transition: var(--transition);
 }
 
 .header.scrolled .logo-top {
@@ -240,8 +241,15 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.6rem;
     font-weight: 800;
     text-transform: uppercase;
-    color: var(--primary);
+    color: white;
     letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #FFFFFF 30%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: var(--transition);
+}
+
+.header.scrolled .logo-gardener {
     background: linear-gradient(135deg, var(--primary) 30%, var(--accent) 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -257,12 +265,16 @@ h1, h2, h3, h4, h5, h6 {
 
 .nav-link {
     text-decoration: none;
-    color: var(--primary);
+    color: rgba(255, 255, 255, 0.9);
     font-weight: 600;
     font-size: 0.95rem;
     transition: var(--transition);
     position: relative;
     padding: 0.25rem 0;
+}
+
+.header.scrolled .nav-link {
+    color: var(--primary);
 }
 
 .nav-link::after {
@@ -292,8 +304,13 @@ h1, h2, h3, h4, h5, h6 {
     background: none;
     border: none;
     font-size: 1.5rem;
-    color: var(--primary);
+    color: white;
     cursor: pointer;
+    transition: var(--transition);
+}
+
+.header.scrolled .mobile-toggle {
+    color: var(--primary);
 }
 
 /* Hero Section */
